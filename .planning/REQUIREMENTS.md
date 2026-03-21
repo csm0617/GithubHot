@@ -75,27 +75,27 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| TREND-01 | TBD | Pending |
-| TREND-02 | TBD | Pending |
-| TREND-03 | TBD | Pending |
-| FILTER-01 | TBD | Pending |
-| FILTER-02 | TBD | Pending |
-| DISPLAY-01 | TBD | Pending |
-| DISPLAY-02 | TBD | Pending |
-| DISPLAY-03 | TBD | Pending |
-| DISPLAY-04 | TBD | Pending |
-| BOOKMARK-01 | TBD | Pending |
-| BOOKMARK-02 | TBD | Pending |
-| BOOKMARK-03 | TBD | Pending |
-| API-01 | TBD | Pending |
-| API-02 | TBD | Pending |
-| API-03 | TBD | Pending |
+| TREND-01 | Phase 3 | Pending |
+| TREND-02 | Phase 3 | Pending |
+| TREND-03 | Phase 3 | Pending |
+| FILTER-01 | Phase 7 | Pending |
+| FILTER-02 | Phase 7 | Pending |
+| DISPLAY-01 | Phase 6 | Pending |
+| DISPLAY-02 | Phase 8 | Pending |
+| DISPLAY-03 | Phase 6 | Pending |
+| DISPLAY-04 | Phase 10 | Pending |
+| BOOKMARK-01 | Phase 9 | Pending |
+| BOOKMARK-02 | Phase 9 | Pending |
+| BOOKMARK-03 | Phase 9 | Pending |
+| API-01 | Phase 4 | Pending |
+| API-02 | Phase 4 | Pending |
+| API-03 | Phase 4 | Pending |
 
 **Coverage:**
 - v1 requirements: 15 total
-- Mapped to phases: 0
-- Unmapped: 15 ⚠️
+- Mapped to phases: 15
+- Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-03-21*
-*Last updated: 2026-03-21 after initial definition*
+*Last updated: 2026-03-21 after roadmap creation*
