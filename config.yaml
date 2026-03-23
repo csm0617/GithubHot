@@ -1,0 +1,13 @@
+server:
+  port: 8080
+  log_level: info
+
+cors:
+  allowed_origins:
+    - http://localhost:5173
+
+database:
+  path: ./data/githubhot.db
+
+scraper:
+  interval: 30m

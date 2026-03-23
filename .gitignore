@@ -1,0 +1,6 @@
+.run/
+data/*.db
+data/*.db-shm
+data/*.db-wal
+/server
+/server.exe
